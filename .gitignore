@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.file-sorter-log.json
+.DS_Store
+node_modules/
+.env
